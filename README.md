@@ -13,7 +13,7 @@ This project provided practical experience in **Arduino programming, embedded sy
 ## 📸 Project Preview
 
 <p align="center">
-  <img src="Project.jpg" alt="Automatic Barrier Control System">
+  <img src="Project.jpg" alt="Automatic Barrier Control System" width="500">
 </p>
 
 ---
